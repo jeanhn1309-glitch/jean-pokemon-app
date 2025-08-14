@@ -1,0 +1,65 @@
+name: pokedex_flutter
+description: A modern Pokédex app built with Flutter using PokéAPI
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management & DI
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Routing
+  go_router: ^12.1.3
+  
+  # HTTP & Serialization
+  dio: ^5.4.0
+  json_annotation: ^4.8.1
+  freezed_annotation: ^2.4.1
+  
+  # UI & Utils - Optimized for performance
+  cached_network_image: ^3.3.0
+  # Removed shimmer for better performance
+  flutter_staggered_grid_view: ^0.7.0
+  
+  # Logging - Optimized
+  talker: ^3.1.6
+  talker_dio_logger: ^2.3.3
+  
+  # Environment
+  flutter_dotenv: ^5.1.0
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code generation
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  freezed: ^2.4.6
+  riverpod_generator: ^2.3.9
+  
+  # Linting
+  flutter_lints: ^3.0.1
+  
+  # Testing
+  mockito: ^5.4.4
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - .env
